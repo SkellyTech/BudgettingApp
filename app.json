@@ -1,0 +1,17 @@
+﻿{
+  "expo": {
+    "name": "BudgetEnvelopeApp",
+    "slug": "budget-envelope-app",
+    "version": "1.0.0",
+    "sdkVersion": "56.0.0",
+    "platforms": ["ios", "android", "web"],
+    "entryPoint": "./App.js",
+    "scheme": "budgetenvelopeapp",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    }
+  }
+}
