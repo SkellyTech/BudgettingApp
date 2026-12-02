@@ -1,2 +1,77 @@
 # BudgettingApp
-Budget Envelope App The Budget Envelope App is a personal budgeting tool that organizes income and expenses into spending categories called envelopes. It helps users control monthly spending, track savings, plan recurring bills, and review financial trends.
+The Budget Envelope App is a personal budgeting tool that organizes income and expenses into spending categories called envelopes. It helps users control monthly spending, track savings, plan recurring bills, and review financial trends.
+
+# Available Tools
+Dashboard
+Provides a quick overview of:
+
+Deposits
+Withdrawals
+Net balance
+Monthly budget
+Remaining budget
+Recent activity
+Helpful for: Reviewing your financial position in seconds.
+
+Envelopes
+Creates and manages budget categories such as Housing, Groceries, Transportation, and Savings.
+
+You can:
+
+Edit names, goals, and starting balances
+Add or delete envelopes
+Fund an envelope
+Track spending against the goal
+Reset or carry balances into the next month
+Protect an emergency reserve
+Helpful for: Preventing overspending in important categories.
+
+Transactions
+Records and manages income and expenses.
+
+You can:
+
+Add and edit transactions
+Assign expenses to envelopes
+Allocate income to the emergency reserve
+Delete transactions safely
+Search transaction descriptions
+Filter income, expenses, and envelopes
+Attach receipt photos
+Review historical months
+Helpful for: Keeping your spending records accurate and organized.
+
+Forecast
+Uses current activity to estimate:
+
+Monthly deposits
+Monthly withdrawals
+Net cash flow
+Remaining budget
+Average daily spending
+Safe spending per day
+Weekly withdrawal patterns
+Helpful for: Identifying overspending early and planning later payments.
+
+Tools
+Contains recurring and administrative features.
+
+You can:
+
+Schedule recurring income and expenses
+Pause or delete recurring items
+Download JSON backups
+Export transactions to CSV
+Restore a previous JSON backup
+Configure future cloud synchronization
+Helpful for: Automating repeated bills and protecting financial data.
+
+# Overall Benefits
+Provides clear spending limits
+Separates essential expenses from discretionary purchases
+Encourages consistent emergency savings
+Makes recurring obligations easier to track
+Creates an auditable transaction history
+Works for individual or household budgeting
+Uses monthly categories without requiring a bank account
+Saves data locally on the device
