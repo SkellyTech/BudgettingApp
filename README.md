@@ -1,3 +1,9 @@
+<img width="1226" height="707" alt="Screenshot 2026-12-02 152658" src="https://github.com/user-attachments/assets/fa09990b-1763-4ef2-adce-f03815fd1569" />
+<img width="1211" height="714" alt="Screenshot 2026-12-02 152651" src="https://github.com/user-attachments/assets/31fcb4e6-5eb6-45ec-8559-0653813bb68a" />
+
+
+
+
 # BudgettingApp
 The Budget Envelope App is a personal budgeting tool that organizes income and expenses into spending categories called envelopes. It helps users control monthly spending, track savings, plan recurring bills, and review financial trends.
 
