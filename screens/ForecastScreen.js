@@ -16,6 +16,15 @@ export default function ForecastScreen() {
     selectMonth,
   } = useBudget();
 
+  const today = new Date();
+  const remainingDays = Math.max(
+    new Date(today.getFullYear(), today.getMonth() + 1, 0).getDate() - today.getDate(),
+    1,
+  );
+  const elapsedDays = Math.max(today.getDate(), 1);
+  const averageDailySpending = getTotalExpenses() / elapsedDays;
+  const safeToSpend = getRemaining() / remainingDays;
+
   const liveForecastItems = [
     { id: '1', label: 'Deposits this month', value: `+$${getTotalIncome().toLocaleString()}` },
     { id: '2', label: 'Withdrawals this month', value: `-$${getTotalExpenses().toLocaleString()}` },
@@ -37,14 +46,6 @@ export default function ForecastScreen() {
     weeklySpending[week - 1].value += Math.abs(transaction.amount);
   });
   const maxWeeklySpending = Math.max(...weeklySpending.map((week) => week.value), 1);
-  const today = new Date();
-  const remainingDays = Math.max(
-    new Date(today.getFullYear(), today.getMonth() + 1, 0).getDate() - today.getDate(),
-    1,
-  );
-  const elapsedDays = Math.max(today.getDate(), 1);
-  const averageDailySpending = getTotalExpenses() / elapsedDays;
-  const safeToSpend = getRemaining() / remainingDays;
 
   return (
     <AppBackground>
